@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Canvas – Mini-mal",
+  "version": "1.0",
+  "description": "Lagre ein personleg mini-mal og set han inn i kommentarfeltet i Speed Grader.",
+  "permissions": ["scripting", "activeTab", "tabs", "storage"],
+  "host_permissions": [
+    "https://*.instructure.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "sett-inn-miniMal": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+H",
+        "mac": "Command+Shift+H"
+      },
+      "description": "Set inn mini-mal"
+    }
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png"
+    }
+  }
+}
